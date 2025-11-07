@@ -1,0 +1,35 @@
+VERSION 07-11-2025 19:42:10
+FIG #E:\vlsi_practical_practice\vlsi_practical_practice\inverter_90.MSK
+BB(40,3,96,53)
+SIMU #1.00
+REC(40,31,24,22,NW)
+REC(53,37,5,10,DP)
+REC(46,37,5,10,DP)
+REC(53,7,5,10,DN)
+REC(46,7,5,10,DN)
+REC(55,8,2,2,CO)
+REC(55,38,2,2,CO)
+REC(55,44,2,2,CO)
+REC(47,14,2,2,CO)
+REC(47,38,2,2,CO)
+REC(47,8,2,2,CO)
+REC(47,44,2,2,CO)
+REC(55,14,2,2,CO)
+REC(51,4,2,46,PO)
+REC(54,7,4,40,ME)
+REC(46,3,4,14,ME)
+REC(46,37,4,14,ME)
+REC(51,37,2,10,DP)
+REC(51,7,2,10,DN)
+RLCC 56 21 61 21 1 #0.001
+TITLE 48 4  #Vss
+$0 1000 0 
+TITLE 48 49  #Vdd
+$1 1000 0 
+TITLE 61 50  #Vdd
+$1 1000 0 
+TITLE 52 26  #Vin
+$c 1000 0 0.0400 0.0500 0.0900 0.1000 
+TITLE 57 26  #Vout
+$v 1000 0 
+FFIG E:\vlsi_practical_practice\vlsi_practical_practice\inverter_90.MSK
